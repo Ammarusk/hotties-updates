@@ -1,8 +1,8 @@
 {
-  "versionName": "1.2.1",
-  "versionCode": 4,
-  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-1.2.1.apk",
-  "sha256": "cc61230e928e441bbd5347361861760da7fef844d34419a4dba3f24df1f7ed94",
+  "versionName": "1.2.2",
+  "versionCode": 5,
+  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-1.2.2.apk",
+  "sha256": "9fa336709537114a3f8e0e0a4f599b2fd70502c2d13d9525d3eacfa032892f5f",
   "size": 489324,
-  "notes": "New Hotties app icon."
+  "notes": "Pachat-style clean chat UI v2.3. Update check moved into Settings."
 }
