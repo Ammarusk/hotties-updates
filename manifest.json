@@ -1,8 +1,8 @@
 {
-  "versionName": "1.2.4",
-  "versionCode": 7,
-  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-1.2.4.apk",
-  "sha256": "82ec724c2f5c55a932cb2974a3a402656495c21623d3056dbaef6c4654f9e839",
+  "versionName": "1.2.5",
+  "versionCode": 8,
+  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-1.2.5.apk",
+  "sha256": "6d9a6004ae1bfe068a38467fab27cd8cf3ccdb24c45c17ca6ee122c98a337b55",
   "size": 489324,
-  "notes": "v2.8: stuck-typing fix \u2014 sync timeouts, 5s server poll, stale page can never stick."
+  "notes": "v2.9: swipe a message to reply, freeze fix (no idle full re-renders), no notification while inside the app, opening the app clears message notifications."
 }
