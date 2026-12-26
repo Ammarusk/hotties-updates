@@ -1,8 +1,8 @@
 {
-  "versionName": "1.1.0",
-  "versionCode": 2,
-  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-1.1.0.apk",
-  "sha256": "d11596851cb167d880c91d63a76b5373e55c16a314931c3e166e1ace05b93a49",
+  "versionName": "1.2.0",
+  "versionCode": 3,
+  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-1.2.0.apk",
+  "sha256": "fa744249a2e697c297f4893fdc09784def0421c9f8294cf3ec3daf4a372fc6ac",
   "size": 99135,
-  "notes": "صور ورسائل صوتية، حضور وتفاعلات واقتباس وتثبيت وإعدادات وتصدير المحادثة."
+  "notes": "English LTR interface, fresh UI guaranteed, notifications for new replies."
 }
