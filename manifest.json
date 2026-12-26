@@ -1,8 +1,8 @@
 {
-  "versionName": "1.2.2",
-  "versionCode": 5,
-  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-1.2.2.apk",
-  "sha256": "9fa336709537114a3f8e0e0a4f599b2fd70502c2d13d9525d3eacfa032892f5f",
+  "versionName": "1.2.3",
+  "versionCode": 6,
+  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-1.2.3.apk",
+  "sha256": "d0e2fa61558f2eb1985dc3f54345cbb517d1d4b714804cd407ec66b8e21d6934",
   "size": 489324,
-  "notes": "Pachat-style clean chat UI v2.3. Update check moved into Settings."
+  "notes": "v2.4: replies sync on reopen, native voice recording, chat background and theme colours."
 }
