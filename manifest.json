@@ -1,8 +1,8 @@
 {
-  "versionName": "1.2.5",
-  "versionCode": 8,
-  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-1.2.5.apk",
-  "sha256": "6d9a6004ae1bfe068a38467fab27cd8cf3ccdb24c45c17ca6ee122c98a337b55",
+  "versionName": "1.2.6",
+  "versionCode": 9,
+  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-1.2.6.apk",
+  "sha256": "32b88f2e7bb5f2d56ce39c75a0831954f6bace5f8ad3c73d9aa58cafec1e14e8",
   "size": 489324,
-  "notes": "v2.9: swipe a message to reply, freeze fix (no idle full re-renders), no notification while inside the app, opening the app clears message notifications."
+  "notes": "v3.1 security: trusted-origin navigation, bridge hardening, update source pinning. UI v3.1 server-side."
 }
