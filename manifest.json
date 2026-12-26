@@ -1,8 +1,8 @@
 {
-  "versionName": "1.2.3",
-  "versionCode": 6,
-  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-1.2.3.apk",
-  "sha256": "d0e2fa61558f2eb1985dc3f54345cbb517d1d4b714804cd407ec66b8e21d6934",
+  "versionName": "1.2.4",
+  "versionCode": 7,
+  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-1.2.4.apk",
+  "sha256": "82ec724c2f5c55a932cb2974a3a402656495c21623d3056dbaef6c4654f9e839",
   "size": 489324,
-  "notes": "v2.4: replies sync on reopen, native voice recording, chat background and theme colours."
+  "notes": "v2.8: stuck-typing fix \u2014 sync timeouts, 5s server poll, stale page can never stick."
 }
