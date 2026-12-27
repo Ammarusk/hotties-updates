@@ -1,14 +1,16 @@
 {
-  "versionName": "1.1.0",
-  "version_name": "1.1.0",
-  "version": "1.1.0",
-  "versionCode": 4,
-  "version_code": 4,
-  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.1.0.apk",
-  "apk_url": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.1.0.apk",
-  "url": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.1.0.apk",
-  "download_url": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.1.0.apk",
-  "sha256": "02721453557795af9f090561024362d69972032376b5d0c130f776e3757da948",
-  "size": 551909,
-  "notes": "Hotties Native 1.1.0: opens straight into chat, agent registry/settings with roles and permissions, @mention targeting, SSE streaming with poll fallback, stop session, SQLite offline history, optional encrypted local API keys."
+  "versionName": "1.2.0",
+  "version_name": "1.2.0",
+  "version": "1.2.0",
+  "versionCode": 5,
+  "version_code": 5,
+  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.2.0.apk",
+  "apk_url": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.2.0.apk",
+  "url": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.2.0.apk",
+  "download_url": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.2.0.apk",
+  "sha256": "e2ace750422017cbe5c05513106dbc0fa90ea44d4d33aafc1e3e44f217441bfb",
+  "size": 606225,
+  "notes": "Hotties Native 1.2.0: swipe-to-reply, quiet mode + All/single routing, ticks, connection health, last-read opening with unread divider, Needs-you approvals, tasks, memory/pinned decisions, collect proposals, daily summary, voice room autoplay, transcripts, attachment preview/download, search filters, priority notifications, offline outbox auto-resend. STAGED: publish only after /api/memory /api/tasks /api/approvals /api/proposals/collect /api/summary answer live (404 on 2026-12-27).",
+  "_staged": true,
+  "_publish_when": "feature endpoints live, then byte-verify manifest + APK"
 }
