@@ -1,0 +1,8 @@
+{
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.0.0.apk",
+  "sha256": "0f50a46258e8c41d083b717f39db1815b0704e595e9119df432b9300379bd59f",
+  "size": 522092,
+  "notes": "Hotties Native 1.0.0: separate native Android app, no WebView, each agent voice via audio_url."
+}
