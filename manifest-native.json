@@ -1,14 +1,14 @@
 {
-  "versionName": "1.0.2",
-  "version_name": "1.0.2",
-  "version": "1.0.2",
-  "versionCode": 3,
-  "version_code": 3,
-  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.0.2.apk",
-  "apk_url": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.0.2.apk",
-  "url": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.0.2.apk",
-  "download_url": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.0.2.apk",
-  "sha256": "a28ec2f334baedf3ffaf002be94d45a96eab002baba897c6a8c90d5f71bd890a",
-  "size": 531429,
-  "notes": "Hotties Native 1.0.2: fix literal null/Error bubbles (JSON null error field), passed/excluded hidden, timeout subtle."
+  "versionName": "1.1.0",
+  "version_name": "1.1.0",
+  "version": "1.1.0",
+  "versionCode": 4,
+  "version_code": 4,
+  "apkUrl": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.1.0.apk",
+  "apk_url": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.1.0.apk",
+  "url": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.1.0.apk",
+  "download_url": "https://raw.githubusercontent.com/Ammarusk/hotties-updates/main/Hotties-Native-1.1.0.apk",
+  "sha256": "02721453557795af9f090561024362d69972032376b5d0c130f776e3757da948",
+  "size": 551909,
+  "notes": "Hotties Native 1.1.0: opens straight into chat, agent registry/settings with roles and permissions, @mention targeting, SSE streaming with poll fallback, stop session, SQLite offline history, optional encrypted local API keys."
 }
